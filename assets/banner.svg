@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="220" viewBox="0 0 1280 220">
+  <rect width="1280" height="220" fill="#0E1A2B"/>
+  <g transform="translate(560,22)">
+    <rect width="48" height="48" rx="10" fill="#14263D" stroke="#2ED39A" stroke-width="1.5"/>
+    <g transform="translate(4,4) scale(0.625)">
+      <polyline points="14,34 26,46 50,18" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="14" cy="34" r="6" fill="#2ED39A"/><circle cx="26" cy="46" r="6" fill="#fff"/><circle cx="50" cy="18" r="7" fill="#2ED39A"/>
+    </g>
+    <text x="62" y="32" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff">Mohcine Madkour</text>
+  </g>
+  <text x="640" y="110" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#fff">Build, Evaluate &amp; Ship Agentic AI you can trust in</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0E1A2B">
+    <rect x="300" y="130" width="160" height="40" rx="6" fill="#fff"/><text x="380" y="157" text-anchor="middle">Healthcare</text>
+    <rect x="476" y="130" width="120" height="40" rx="6" fill="#fff"/><text x="536" y="157" text-anchor="middle">Pharma</text>
+    <rect x="612" y="130" width="130" height="40" rx="6" fill="#fff"/><text x="677" y="157" text-anchor="middle">Finance</text>
+    <text x="760" y="157" fill="#fff" font-weight="400">and</text>
+    <rect x="806" y="130" width="174" height="40" rx="6" fill="#2ED39A"/><text x="893" y="157" text-anchor="middle">Industry 4.0</text>
+  </g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#8FA0B5">
+    <text x="24" y="205">LLM Evals · Multi-Agent Systems · RAG · MLOps</text>
+    <text x="1256" y="205" text-anchor="end">AWS · Bedrock · Langfuse · FHIR · Python</text>
+  </g>
+</svg>
